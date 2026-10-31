@@ -1,4 +1,4 @@
-# Rome2Rio (rome2rio)
+# Rome2Rio
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,109 +66,112 @@
 
 Rome2Rio is a multi-modal travel planning platform founded in Melbourne, Australia in 2011, and part of the Omio Group since 2019. It covers 240+ countries, 10 million+ locations, and 20,000+ transport operators, enabling door-to-door route discovery across flights, trains, buses, ferries, and driving. Developers can access route search, geocoding, and autocomplete capabilities through the Rome2Rio REST API, which returns JSON responses covering routes, segments, duration, and operator information for any two points worldwide.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/rome2rio/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/rome2rio/refs/heads/main/apis.yml)
+**Areas:** Travel · Multi-Modal · Transportation · Routes · Transit · Flights · Trains · Bus · Ferries · Navigation
 
-## Scope
+## Rome2Rio on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Rome2Rio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rome2rio/](https://apis.io/providers/rome2rio/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (3)
 
-- Travel
-- Multi-Modal
-- Transportation
-- Routes
-- Transit
-- Flights
-- Trains
-- Buses
-- Ferries
-- Navigation
+- [Rome2Rio Search API](https://apis.io/apis/rome2rio/search/) — The Rome2Rio Search API returns multi-modal door-to-door travel routes between any origin and destination worldwide. Given origin and destination as place…
+- [Rome2Rio Autocomplete API](https://apis.io/apis/rome2rio/autocomplete/) — The Rome2Rio Autocomplete API provides place-name suggestions as a user types, returning a ranked list of matching locations (cities, airports, train…
+- [Rome2Rio Geocode API](https://apis.io/apis/rome2rio/geocode/) — The Rome2Rio Geocode API resolves a place-name or address string to a canonical Rome2Rio place record with geographic coordinates, place type, and country,…
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-06-13
-- **Modified:** 2026-06-13
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### JSON-LD (1)
 
-### Rome2Rio Search API
+Linked-data contexts for the provider's vocabulary.
 
-The Rome2Rio Search API returns multi-modal door-to-door travel routes between any origin and destination worldwide. Given origin and destination as place names or coordinates, it returns a ranked list of routes covering flights, trains, buses, ferries, and driving, with segment details, durations, operators, and indicative pricing information. Responses are JSON over HTTP. The API covers 700+ airlines and 2 million surface routes.
+- [Apis Context](https://apis.io/jsonld/rome2rio/apis/)
 
-- **Human URL:** [https://www.rome2rio.com/documentation/1-4/search/](https://www.rome2rio.com/documentation/1-4/search/)
-- **Base URL:** `http://free.rome2rio.com/api/1.4`
+#### Security (1)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Travel
-- Routes
-- Multi-Modal
-- Transportation
-- Transit
-- Flights
-- Trains
-- Buses
-- Ferries
+- [Rome2Rio Domain Security](https://apis.io/security/rome2rio/rome2rio-domain-security/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://www.rome2rio.com/documentation/1-4/search/)
+Published plans, tiers and prices.
 
-### Rome2Rio Autocomplete API
+- [Rome2Rio Plans Pricing](https://apis.io/plans/rome2rio/rome2rio-plans-pricing/)
 
-The Rome2Rio Autocomplete API provides place-name suggestions as a user types, returning a ranked list of matching locations (cities, airports, train stations, addresses) that can be passed as origin or destination to the Search API. Responses are JSON and the endpoint is hosted on the same free.rome2rio.com base.
+#### Rate limits (1)
 
-- **Human URL:** [https://www.rome2rio.com/documentation/1-4/autocomplete/](https://www.rome2rio.com/documentation/1-4/autocomplete/)
-- **Base URL:** `http://free.rome2rio.com/api/1.4`
+Published request limits.
 
-#### Tags
+- [Rome2Rio Rate Limits](https://apis.io/rate-limits/rome2rio/rome2rio-rate-limits/)
 
-- Autocomplete
-- Places
-- Geocoding
-- Travel
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation](https://www.rome2rio.com/documentation/1-4/autocomplete/)
+- [Rome2Rio Finops](https://apis.io/finops/rome2rio/rome2rio-finops/)
 
-### Rome2Rio Geocode API
+## Where to find this API
 
-The Rome2Rio Geocode API resolves a place-name or address string to a canonical Rome2Rio place record with geographic coordinates, place type, and country, enabling precise origin and destination inputs for the Search API. Responses are JSON.
-
-- **Human URL:** [https://www.rome2rio.com/documentation/1-4/geocode/](https://www.rome2rio.com/documentation/1-4/geocode/)
-- **Base URL:** `http://free.rome2rio.com/api/1.4`
-
-#### Tags
-
-- Geocoding
-- Places
-- Coordinates
-- Travel
-
-#### Properties
-
-- [Documentation](https://www.rome2rio.com/documentation/1-4/geocode/)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.rome2rio.com/)
-- [About](https://www.rome2rio.com/about/)
 - [Documentation](https://www.rome2rio.com/documentation/1-4/search/)
-- [Blog](https://www.rome2rio.com/blog/)
 - [Support](https://help.rome2rio.com/en/support/tickets/new)
-- [HelpCenter](https://help.rome2rio.com/)
-- [PrivacyPolicy](https://www.rome2rio.com/privacy/)
-- [TermsOfService](https://www.rome2rio.com/about/terms/)
-- [GitHub](https://github.com/rome2rio)
-- [LinkedIn](https://www.linkedin.com/company/rome2rio)
-- [Advertise](https://www.rome2rio.com/advertise/)
-- [GetListed](https://www.rome2rio.com/get-listed/)
+- [Blog](https://www.rome2rio.com/blog/)
+- [Terms of service](https://www.rome2rio.com/about/terms/)
+- [Privacy policy](https://www.rome2rio.com/privacy/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 11.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 6.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 5.3 |
+
+**Agent readiness 0.6** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.8** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rome2rio/](https://apis.io/providers/rome2rio/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rome2Rio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rome2rio/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
